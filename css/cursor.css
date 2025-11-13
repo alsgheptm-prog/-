@@ -1,0 +1,19 @@
+#cursor-light {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 220px;
+  pointer-events: none;
+  /* 더욱 강한 중심광 + 부드러운 퍼짐 */
+  background: radial-gradient(circle,
+    rgba(180,200,255,0.8) 0%,
+    rgba(160,180,255,0.4) 40%,
+    rgba(15,23,42,0) 80%
+  );
+  transform: translate(-50%, -50%);
+  transition: top 0.05s ease, left 0.05s ease;
+  z-index: 9999;
+  mix-blend-mode: screen;
+  filter: blur(22px);
+}

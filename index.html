@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>김동우 포트폴리오 | Web Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/cursor.css" />
+</head>
+<body>
+  <div id="cursor-light"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-mark">KD</div>
+        <div class="brand-text">
+          <span class="name">KIM DONGWOO</span>
+          <span class="role">Web · Backend · AI</span>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#hero" class="active">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="section hero-section">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="hero-kicker">PORTFOLIO · KIM DONGWOO</p>
+          <h1 class="hero-title">
+            사람의 감정과 일상을<br />
+            <span>서비스로 바꾸는</span> 개발자
+          </h1>
+          <p class="hero-caption">
+            감정 관리, 점심 메뉴 추천처럼 <strong>“매일 부딪히는 고민”</strong>을 웹서비스로 풀어내는 개발자 김동우입니다.
+            설계부터 배포까지 한 흐름으로 책임지는 것을 좋아하고, 실제 사용자의 경험을 최우선으로 생각합니다.
+          </p>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>2</strong>
+              <span>실서비스 배포</span>
+            </div>
+            <div class="metric">
+              <strong>12+</strong>
+              <span>커스텀 화면 설계</span>
+            </div>
+            <div class="metric">
+              <strong>AI</strong>
+              <span>감정·추천 모델 연동</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+            <a href="#about" class="btn btn-ghost">자기소개 읽기</a>
+          </div>
+
+          <div class="chip-row">
+            <span class="chip">FastAPI · Spring Boot</span>
+            <span class="chip">SQLAlchemy · JPA</span>
+            <span class="chip">TensorFlow · scikit-learn</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-panel">
+            <div class="hero-pill-row">
+              <span class="hero-pill">Emotion Control App</span>
+              <span class="hero-pill">ChatFood LunchBot</span>
+              <span class="hero-pill">실제 사용자 중심 설계</span>
+            </div>
+            <div class="hero-preview">
+              <div class="hero-preview-main">
+                <h3>사람이 돌아오는 웹서비스</h3>
+                <p>
+                  감정을 기록하고, 코칭을 받고, 다음 날 점심 메뉴까지 추천해주는 흐름을 직접 기획하고 구현했습니다.
+                  기능이 아니라 경험을 설계하는 개발자를 지향합니다.
+                </p>
+              </div>
+              <div class="hero-preview-side">
+                마우스를 움직여<br />빛을 따라가 보세요.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects-section">
+      <h2>Projects</h2>
+      <p>
+        “감정 관리”와 “점심 메뉴 추천”이라는 현실적인 문제를 풀기 위해 직접 설계하고 개발한 서비스들입니다.
+        화면·동선·데이터 구조까지 실제 사용자를 기준으로 고민했습니다.
+      </p>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-image-inner emo"></div>
+          </div>
+          <div class="project-text">
+            <h3>Emotion Control App · 감정 코칭 웹앱</h3>
+            <p>
+              사용자가 하루 동안의 감정을 기록하면, AI가 패턴을 분석해 코멘트와 힐링 액션을 제안해주는 서비스입니다.
+              FastAPI · SQLAlchemy 기반 REST API, 감정 리포트 PDF 생성, 차트 시각화를 구현했습니다.
+            </p>
+            <div class="project-tags">
+              <span>FastAPI</span>
+              <span>SQLAlchemy</span>
+              <span>Chart.js</span>
+              <span>TensorFlow · 감정분류</span>
+              <span>PDF 리포트</span>
+            </div>
+            <a class="btn btn-ghost" href="https://emotion-control-app.lumi.ing/healing" target="_blank" rel="noreferrer">
+              Emotion Control App 열기
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card alt">
+          <div class="project-text">
+            <h3>ChatFood · 점심 메뉴 추천 & 식당 검색</h3>
+            <p>
+              “오늘 뭐 먹지?”를 줄여주는 점심 메뉴 추천 서비스입니다.
+              Spring Boot 기반 팀 프로젝트에서 화면 설계, HTML/CSS, 인터랙티브 UI, 식당 검색 동선을 담당했습니다.
+            </p>
+            <div class="project-tags">
+              <span>Spring Boot</span>
+              <span>HTML/CSS · 반응형 UI</span>
+              <span>지도/검색 인터페이스</span>
+              <span>팀 프로젝트 협업</span>
+            </div>
+            <a class="btn btn-ghost" href="https://chatfood-spring-boot.onrender.com/" target="_blank" rel="noreferrer">
+              ChatFood 서비스 열기
+            </a>
+          </div>
+          <div class="project-image">
+            <div class="project-image-inner chat"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills-section">
+      <h2>Skills</h2>
+      <div class="skills-layout">
+        <div class="skill-group">
+          <h3>Backend & Infra</h3>
+          <div class="skill-list">
+            <span class="skill-pill">Python · FastAPI</span>
+            <span class="skill-pill">Java · Spring Boot</span>
+            <span class="skill-pill">SQLAlchemy · JPA</span>
+            <span class="skill-pill">PostgreSQL · MySQL</span>
+            <span class="skill-pill">REST API 설계</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Frontend & UX</h3>
+          <div class="skill-list">
+            <span class="skill-pill">HTML · CSS · JS</span>
+            <span class="skill-pill">반응형 레이아웃</span>
+            <span class="skill-pill">Glassmorphism</span>
+            <span class="skill-pill">인터랙션 · 마이크로 UX</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>AI & Data</h3>
+          <div class="skill-list">
+            <span class="skill-pill">TensorFlow</span>
+            <span class="skill-pill">scikit-learn</span>
+            <span class="skill-pill">분류/추천 모델 기초</span>
+            <span class="skill-pill">데이터 전처리</span>
+          </div>
+        </div>
+        <p class="skill-note">
+          새로운 스택은 작은 예제를 빠르게 만들어보는 방식으로 익히고 있습니다.
+          “이 기술로 사용자에게 어떤 경험을 줄 수 있을까?”를 항상 먼저 생각합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+      <h2>About Me</h2>
+      <div class="about-body">
+        <p>
+          안녕하세요. <strong>“사람이 실제로 쓰는 웹서비스”</strong>를 만드는 개발자 <strong>김동우</strong>입니다.
+          저는 추상적인 기술보다, 누군가의 하루를 조금이라도 편하게 만드는 서비스를 만드는 데에 큰 보람을 느낍니다.
+        </p>
+        <p>
+          Emotion Control App에서는 감정 기록 → 분석 → 피드백 → 리포트 생성까지 하나의 흐름으로 설계하고 구현했습니다.
+          ChatFood에서는 팀 프로젝트 속에서 UI/UX와 웹 화면을 담당하며,
+          “점심 메뉴를 고를 때 느끼는 피로”를 줄이기 위해 정보를 어떻게 보여줘야 할지 고민했습니다.
+        </p>
+        <p>
+          프론트엔드에서는 인터랙션과 시각적 완성도를 중요하게 생각합니다.
+          작은 hover, 부드러운 스크롤, 커서 불빛 효과처럼, 사용자가 느끼는 “손맛”을 구현하는 걸 즐깁니다.
+          백엔드에서는 명확한 API 설계와 예측 가능한 데이터 구조를 지향합니다.
+        </p>
+        <p>
+          저는 기능이 돌아가는 것에서 멈추지 않고,
+          <strong>“처음 보는 사람에게도 구조가 설명되는 코드”</strong>를 목표로 폴더 구조, 주석, 커밋 메시지까지 신경 씁니다.
+          이 포트폴리오는 그런 고민과 시도가 담긴 결과물입니다.
+        </p>
+        <div class="about-contact">
+          <span>📞 010-7634-3685</span>
+          <span>📧 ehdn1401@naver.com</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARNING -->
+    <section class="section learning-section">
+      <h2>Learning</h2>
+      <p>
+        앞으로는 React, TypeScript, 심화 Spring Boot, 대규모 트래픽을 고려한 아키텍처 설계 등을 깊게 학습할 계획입니다.
+        단순히 스택을 늘리는 것이 아니라, 실제 서비스에 적용해볼 수 있는 수준까지 가져가는 것을 목표로 하고 있습니다.
+      </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <h2>Contact</h2>
+      <p>사람들의 삶을 편하게 만드는 웹서비스를 함께 만들 기회를 기다리고 있습니다.</p>
+      <ul>
+        <li>📞 010-7634-3685</li>
+        <li>📧 ehdn1401@naver.com</li>
+      </ul>
+      <a href="mailto:ehdn1401@naver.com" class="btn btn-primary">이메일 보내기</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © 2025 김동우 · 사람 중심 웹서비스를 만드는 개발자
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cursor.js"></script>
+</body>
+</html>
